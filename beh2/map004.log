@@ -1,0 +1,12 @@
+ds=0.004 h=0.0001 states=2 Dmov band0: min Lambda +1.280  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=2 Dmov band1: min Lambda -0.343  area(Lambda<0) 0.4172 bohr*a.u.  = 0.0664 Planck cells
+ds=0.004 h=0.0001 states=2 Dfix band0: min Lambda +1.275  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=2 Dfix band1: min Lambda -0.324  area(Lambda<0) 0.3940 bohr*a.u.  = 0.0627 Planck cells
+ds=0.004 h=0.0001 states=3 Dmov band0: min Lambda +1.281  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=3 Dmov band1: min Lambda -0.343  area(Lambda<0) 0.4172 bohr*a.u.  = 0.0664 Planck cells
+ds=0.004 h=0.0001 states=3 Dfix band0: min Lambda +1.277  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=3 Dfix band1: min Lambda -0.324  area(Lambda<0) 0.3940 bohr*a.u.  = 0.0627 Planck cells
+ds=0.004 h=0.0001 states=4 Dmov band0: min Lambda +1.281  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=4 Dmov band1: min Lambda -0.343  area(Lambda<0) 0.4188 bohr*a.u.  = 0.0667 Planck cells
+ds=0.004 h=0.0001 states=4 Dfix band0: min Lambda +1.277  area(Lambda<0) 0.0000 bohr*a.u.  = 0.0000 Planck cells
+ds=0.004 h=0.0001 states=4 Dfix band1: min Lambda -0.324  area(Lambda<0) 0.3948 bohr*a.u.  = 0.0628 Planck cells
