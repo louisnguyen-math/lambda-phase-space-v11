@@ -1,0 +1,4 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pyscf>=2.4   # only needed for the LiH scripts (11-15)
